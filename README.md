@@ -11,14 +11,7 @@ A time series is a sequence of data points indexed in time order. Music, by its 
 
 Each of these representations has a strong temporal component, making time series analysis techniques highly applicable.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
